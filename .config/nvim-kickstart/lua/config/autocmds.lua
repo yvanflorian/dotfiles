@@ -16,7 +16,7 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 -- Set filetype for .vw files to SQL
 vim.api.nvim_create_autocmd({ "BufRead", "BufNewFile" }, {
 	pattern = { "*.vw" },
-	command = "set filetype=sql",
+	command = "set filetype=plsql",
 })
 
 -- Set filetype for .pkb and .pks files to plsql

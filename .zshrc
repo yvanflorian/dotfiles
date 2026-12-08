@@ -146,3 +146,7 @@ json_stringify(){
   echo "$1" | jq -R .
 }
 alias vim="NVIM_APPNAME=nvim-kickstart nvim"
+
+
+# Added by Antigravity CLI installer
+export PATH="/home/yvanflorian/.local/bin:$PATH"
